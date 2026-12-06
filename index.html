@@ -1,199 +1,212 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Luxury Wedding Girls Clothes</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#fff5f8;color:#42202d;font-family:Arial}
-header{background:#d94378;color:white;padding:22px;text-align:center}
-header h1{font-size:25px;margin:5px}
-nav{background:white;padding:14px;text-align:center;position:sticky;top:0}
-nav a{color:#bd3265;margin:10px;text-decoration:none;font-weight:bold}
-.hero{text-align:center;padding:30px 12px;background:#ffe0eb}
-.hero h2{color:#b52e60}
-main{padding:15px}
-h2{text-align:center;color:#bd3265}
-.products{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.card{background:white;border-radius:12px;overflow:hidden;text-align:center;padding-bottom:13px;box-shadow:0 2px 8px #e8cbd5}
-.card img{width:100%;height:170px;object-fit:cover}
-.card h3{font-size:15px}
-.price{font-size:19px;color:#c12d64;font-weight:bold}
-select,input{padding:10px;border:1px solid #e3b8ca;border-radius:7px;width:90%;margin:5px}
-button,.btn{background:#d94378;color:white;border:0;padding:11px 15px;border-radius:8px;cursor:pointer;text-decoration:none;display:inline-block;margin:5px}
-.cartbox{background:white;padding:15px;margin-top:25px;border-radius:12px}
-.cartitem{border-bottom:1px solid #eee;padding:10px 0}
-.total{font-size:21px;font-weight:bold;color:#bd3265}
-#checkout{background:white;padding:15px;border-radius:12px;margin-top:20px}
-#checkout input{width:100%;padding:12px;margin:7px 0}
-footer{text-align:center;background:#8d3154;color:white;padding:20px;margin-top:25px}
-@media(min-width:650px){.products{grid-template-columns:repeat(4,1fr)}}
+body{margin:0;font-family:Arial;background:#fff5fa;color:#333}
+header{background:#d63384;color:white;text-align:center;padding:22px}
+header h1{margin:0;font-size:25px}
+nav{background:#9d174d;padding:12px;text-align:center;color:white}
+nav a{color:white;margin:8px;text-decoration:none}
+.container{padding:15px;max-width:1100px;margin:auto}
+h2{text-align:center;color:#b42368}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:14px}
+.card{background:white;padding:10px;border-radius:12px;box-shadow:0 2px 8px #ddd}
+.card img{width:100%;height:180px;object-fit:cover;border-radius:9px}
+.card h3{font-size:15px;margin:8px 0}
+.price{color:#c2185b;font-weight:bold}
+button{border:0;background:#d63384;color:white;padding:10px;border-radius:7px;cursor:pointer;margin:4px}
+.gallery{display:flex;gap:5px;overflow-x:auto;margin:6px 0}
+.gallery img{width:48px;height:55px;object-fit:cover;border-radius:5px;cursor:pointer}
+input,select,textarea{width:100%;padding:11px;margin:6px 0;border:1px solid #ddd;border-radius:7px}
+.panel{background:white;padding:15px;margin:15px 0;border-radius:12px}
+footer{text-align:center;background:#9d174d;color:white;padding:20px;margin-top:25px}
 </style>
 </head>
 <body>
 
 <header>
 <h1>Luxury Wedding Girls Clothes</h1>
-<p>Beautiful Wedding & Party Wear Collection ❤️</p>
+<p>Beautiful Fashion Collection</p>
 </header>
 
 <nav>
-<a href="#home">Home</a>
-<a href="#collection">Collection</a>
-<a href="#cart">My Cart 🛒</a>
+<a href="#products">Products</a>
+<a href="#cart">My Cart</a>
+<a href="#checkout">Checkout</a>
 </nav>
 
-<section class="hero" id="home">
-<h2>Welcome to Our Fashion Store</h2>
-<p>Shop beautiful wedding dresses and stylish outfits.</p>
-<a class="btn" href="#collection">Shop Now</a>
-</section>
+<div class="container">
+<h2>Our Fashion Collection</h2>
+<div id="products" class="products"></div>
 
-<main>
-<h2 id="collection">Our Collection</h2>
-<div class="products" id="products"></div>
-
-<section class="cartbox" id="cart">
-<h2>🛒 My Shopping Cart</h2>
+<div class="panel" id="cart">
+<h2>My Shopping Cart</h2>
 <div id="cartItems">Your cart is empty.</div>
-<p class="total">Total: ₹<span id="total">0</span></p>
-<button onclick="showCheckout()">Proceed to Checkout</button>
-</section>
+<h3 id="total">Total: ₹0</h3>
+</div>
 
-<section id="checkout" style="display:none">
-<h2>Delivery Details</h2>
-<input id="customer" placeholder="Your Full Name">
-<input id="phone" type="tel" placeholder="Mobile Number">
-<input id="address" placeholder="Full Delivery Address">
-<input id="pincode" placeholder="PIN Code">
-<h3>Payment Option</h3>
-<p>UPI Payment</p>
-<button onclick="payNow()">Pay Now with UPI</button>
-<button onclick="orderWhatsApp()">Place Order on WhatsApp</button>
-<p id="message"></p>
-</section>
-</main>
+<div class="panel" id="checkout">
+<h2>Checkout</h2>
+<input id="customer" placeholder="Your Name">
+<input id="mobile" placeholder="Mobile Number" inputmode="numeric">
+<textarea id="address" placeholder="Full Delivery Address"></textarea>
+<input id="pincode" placeholder="Pincode" inputmode="numeric">
+<button onclick="orderWhatsApp()">Order on WhatsApp</button>
+<button onclick="payNow()">Pay Now</button>
+<p>Payment confirmation must be checked separately.</p>
+</div>
+</div>
 
 <footer>
-<p>Luxury Wedding Girls Clothes</p>
-<p>Thank you for shopping with us ❤️</p>
+<p>© 2026 Luxury Wedding Girls Clothes</p>
+<p>Made with ❤️ for Fashion Lovers</p>
 </footer>
 
 <script>
-const WHATSAPP="919694156389";
-const UPI="9694156389@ptyes";
+const WHATSAPP = "919694156389";
+const UPI = "9694156389@ptyes";
 
-const products=[
-{id:1,name:"Red Wedding Suit",price:1299,
-img:"https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500"},
-{id:2,name:"Pink Party Wear",price:999,
-img:"https://images.unsplash.com/photo-1583391733956-6c78276477e9?w=500"},
-{id:3,name:"Designer Dress",price:1499,
-img:"https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500"},
-{id:4,name:"Traditional Collection",price:799,
-img:"https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=500"}
+const photos = [
+"https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500",
+"https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=500",
+"https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=500",
+"https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=500",
+"https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=500",
+"https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500"
 ];
 
-let cart=[];
+const products = [
+{id:1,name:"Red Embroidered Suit",price:1299},
+{id:2,name:"Pink Party Wear Suit",price:999},
+{id:3,name:"Black Kurti Set",price:799},
+{id:4,name:"Blue Anarkali Suit",price:1499},
+{id:5,name:"Floral Kurti",price:599}
+];
+
+const categories = [
+{name:"Wedding Lehenga",price:2499},
+{name:"Designer Suit",price:1299},
+{name:"Silk Saree",price:1799},
+{name:"Party Wear Gown",price:1999},
+{name:"Designer Kurti",price:699},
+{name:"Bridal Dress",price:3999},
+{name:"Anarkali Suit",price:1599},
+{name:"Sharara Set",price:1899},
+{name:"Festive Wear",price:1499},
+{name:"Wedding Collection",price:2999}
+];
+
+let id = 6;
+categories.forEach(category=>{
+  for(let i=1;i<=10;i++){
+    products.push({
+      id:id++,
+      name:category.name+" "+i,
+      price:category.price+(i*50)
+    });
+  }
+});
+
+let cart = [];
 
 function showProducts(){
-document.getElementById("products").innerHTML=products.map(p=>`
-<div class="card">
-<img src="${p.img}" alt="${p.name}">
-<h3>${p.name}</h3>
-<p class="price">₹${p.price}</p>
-<select id="size${p.id}">
-<option value="">Select Size</option>
-<option>S</option><option>M</option>
-<option>L</option><option>XL</option><option>XXL</option>
-</select>
-<button onclick="addCart(${p.id})">Add to Cart</button>
-</div>`).join("");
+  const area=document.getElementById("products");
+  area.innerHTML="";
+  products.forEach(p=>{
+    const pics=photos.map((url,i)=>
+      `<img src="${url}" alt="Product photo ${i+1}" onclick="changePhoto(${p.id},${i})">`
+    ).join("");
+
+    area.innerHTML+=`
+      <div class="card">
+        <img id="main${p.id}" src="${photos[p.id%6]}" alt="${p.name}">
+        <div class="gallery">${pics}</div>
+        <h3>${p.name}</h3>
+        <p class="price">₹${p.price}</p>
+        <select id="size${p.id}">
+          <option value="S">Size S</option>
+          <option value="M">Size M</option>
+          <option value="L">Size L</option>
+          <option value="XL">Size XL</option>
+          <option value="XXL">Size XXL</option>
+        </select>
+        <button onclick="addCart(${p.id})">Add to Cart</button>
+      </div>`;
+  });
+}
+
+function changePhoto(id,index){
+  document.getElementById("main"+id).src=photos[index];
 }
 
 function addCart(id){
-let p=products.find(x=>x.id===id);
-let size=document.getElementById("size"+id).value;
-if(!size){alert("Please select a size");return}
-let old=cart.find(x=>x.id===id && x.size===size);
-if(old){old.qty++}
-else{cart.push({...p,size,qty:1})}
-showCart();
-alert("Product added to cart!");
+  const p=products.find(x=>x.id===id);
+  const size=document.getElementById("size"+id).value;
+  const found=cart.find(x=>x.id===id&&x.size===size);
+  if(found) found.qty++;
+  else cart.push({...p,size,qty:1});
+  showCart();
+  alert("Product added to cart!");
 }
 
 function showCart(){
-let el=document.getElementById("cartItems");
-if(!cart.length){el.innerHTML="Your cart is empty."; }
-else{
-el.innerHTML=cart.map((p,i)=>`
-<div class="cartitem">
-<b>${p.name}</b><br>
-Size: ${p.size} | ₹${p.price}<br>
-Quantity:
-<button onclick="changeQty(${i},-1)">−</button>
-${p.qty}
-<button onclick="changeQty(${i},1)">+</button>
-<button onclick="removeItem(${i})">Remove</button>
-</div>`).join("");
-}
-document.getElementById("total").innerText=
-cart.reduce((s,p)=>s+p.price*p.qty,0);
+  const area=document.getElementById("cartItems");
+  if(!cart.length){
+    area.innerHTML="Your cart is empty.";
+  }else{
+    area.innerHTML=cart.map((p,i)=>`
+      <p>${p.name} | Size: ${p.size} |
+      ₹${p.price} × ${p.qty}
+      <button onclick="removeItem(${i})">Remove</button></p>
+    `).join("");
+  }
+  document.getElementById("total").innerText=
+    "Total: ₹"+cart.reduce((s,p)=>s+p.price*p.qty,0);
 }
 
-function changeQty(i,n){
-cart[i].qty+=n;
-if(cart[i].qty<=0)cart.splice(i,1);
-showCart();
-}
-function removeItem(i){cart.splice(i,1);showCart();}
-
-function showCheckout(){
-if(!cart.length){alert("Please add products to cart first");return}
-document.getElementById("checkout").style.display="block";
-document.getElementById("checkout").scrollIntoView({behavior:"smooth"});
-}
-
-function details(){
-let name=document.getElementById("customer").value.trim();
-let phone=document.getElementById("phone").value.trim();
-let address=document.getElementById("address").value.trim();
-let pin=document.getElementById("pincode").value.trim();
-if(!name||!phone||!address||!pin){
-alert("Please fill all delivery details");return null;
-}
-if(!/^[0-9]{10}$/.test(phone)||!/^[0-9]{6}$/.test(pin)){
-alert("Enter valid mobile number and PIN code");return null;
-}
-return {name,phone,address,pin};
-}
-
-function orderText(d){
-let items=cart.map(p=>
-`${p.name}, Size ${p.size}, Qty ${p.qty}, ₹${p.price*p.qty}`
-).join("\n");
-return `New Website Order\nName: ${d.name}\nMobile: ${d.phone}\nAddress: ${d.address}\nPIN: ${d.pin}\n\n${items}\nTotal: ₹${cart.reduce((s,p)=>s+p.price*p.qty,0)}`;
-}
-
-function payNow(){
-let d=details();
-if(!d)return;
-let amount=cart.reduce((s,p)=>s+p.price*p.qty,0);
-let url="upi://pay?pa="+encodeURIComponent(UPI)+
-"&pn="+encodeURIComponent("Luxury Wedding Girls Clothes")+
-"&am="+amount+"&cu=INR";
-document.getElementById("message").innerText=
-"UPI app will open. Confirm the recipient and amount before paying.";
-window.location.href=url;
+function removeItem(i){
+  cart.splice(i,1);
+  showCart();
 }
 
 function orderWhatsApp(){
-let d=details();
-if(!d)return;
-window.open("https://wa.me/"+WHATSAPP+"?text="+
-encodeURIComponent(orderText(d)),"_blank");
+  if(!cart.length){alert("Please add products first.");return;}
+  const name=document.getElementById("customer").value.trim();
+  const mobile=document.getElementById("mobile").value.trim();
+  const address=document.getElementById("address").value.trim();
+  const pin=document.getElementById("pincode").value.trim();
+
+  if(!name||!mobile||!address||!pin){
+    alert("Please fill all details.");
+    return;
+  }
+
+  let msg="New Order - Luxury Wedding Girls Clothes%0A";
+  msg+="Name: "+encodeURIComponent(name)+"%0A";
+  msg+="Mobile: "+encodeURIComponent(mobile)+"%0A";
+  msg+="Address: "+encodeURIComponent(address)+"%0A";
+  msg+="Pincode: "+encodeURIComponent(pin)+"%0A";
+  cart.forEach(p=>{
+    msg+=encodeURIComponent(p.name+" Size "+p.size+
+    " Qty "+p.qty+" Price Rs "+p.price)+"%0A";
+  });
+  msg+="Total: Rs "+cart.reduce((s,p)=>s+p.price*p.qty,0);
+  window.open("https://wa.me/"+WHATSAPP+"?text="+msg,"_blank");
+}
+
+function payNow(){
+  if(!cart.length){alert("Please add products first.");return;}
+  const total=cart.reduce((s,p)=>s+p.price*p.qty,0);
+  const url="upi://pay?pa="+encodeURIComponent(UPI)+
+    "&pn="+encodeURIComponent("Luxury Wedding Girls Clothes")+
+    "&am="+total+"&cu=INR";
+  window.location.href=url;
 }
 
 showProducts();
@@ -201,5 +214,3 @@ showCart();
 </script>
 </body>
 </html>
-
-
