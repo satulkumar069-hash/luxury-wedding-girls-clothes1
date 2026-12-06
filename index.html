@@ -209,7 +209,27 @@ function payNow(){
   window.location.href=url;
 }
 
-showProducts();
+showProducts(function showProducts(){
+  const area = document.getElementById("products");
+
+  area.innerHTML = products.map(p => `
+    <div class="card">
+      <img src="${p.image}" alt="${p.name}">
+      <h3>${p.name}</h3>
+      <p class="price">₹${p.price}</p>
+      <select id="size${p.id}">
+        <option>S</option>
+        <option>M</option>
+        <option>L</option>
+        <option>XL</option>
+        <option>XXL</option>
+      </select>
+      <button onclick="addCart(${p.id})">
+        Add to Cart
+      </button>
+    </div>
+  `).join("");
+});
 showCart();
 </script>
 </body>
